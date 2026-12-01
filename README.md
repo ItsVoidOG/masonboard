@@ -1,22 +1,20 @@
-# Mason Board portfolio
+# Mason Board | Web & Digital Design
 
 A static portfolio for Mason Board, a Web & Digital Designer in Oklahoma City. It includes seven standalone case studies, desktop and mobile website captures, and an about and contact section. All pages run with HTML, CSS and a small JavaScript file for screenshot enlargement. Case studies and screenshot links also work with JavaScript disabled.
 
+[View the portfolio](https://portfolio.masonboard.com/)
+
 ## Preview locally
 
-Extract the ZIP and open `index.html`. To preview it over HTTP, run this command from the extracted folder and open `http://localhost:8000/`.
+Clone or download this repository. From its root, run the command below and open [localhost:8000](http://localhost:8000/).
 
 ```sh
 python -m http.server 8000
 ```
 
-## Deploy to GitHub Pages
+## GitHub Pages
 
-1. Upload the extracted contents to the root of the GitHub repository you choose for the portfolio. Keep `index.html`, `.nojekyll`, `assets/` and `work/` at that level.
-2. Open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select the branch containing the site files, usually `main`, and **/(root)**. Save and open the published URL shown in Pages when deployment finishes.
-
-All site paths are relative and work from a GitHub Pages project subdirectory or a custom domain. See the [GitHub Pages documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+The site is configured to deploy from the root of `main` through GitHub Pages. The root `CNAME` file defines `portfolio.masonboard.com` as the custom domain. The `.nojekyll` file lets GitHub Pages serve the static files directly.
 
 ## Edit the portfolio
 
@@ -28,7 +26,7 @@ All site paths are relative and work from a GitHub Pages project subdirectory or
 | Screenshot viewer behavior | `assets/site.js` |
 | Screenshots | `assets/captures/` |
 
-The contact section links to LinkedIn and GitHub. To add an email address, add a link to the contact section with `href="mailto:your-address@your-domain.com"` and visible link text. Use an address you want visitors to see. Once you choose the deployment URL, you can add page-specific canonical URLs and absolute Open Graph image URLs in each page’s `<head>`.
+The contact section links to LinkedIn and GitHub. To add an email address, add a link to the contact section with `href="mailto:your-address@your-domain.com"` and visible link text. Use an address you want visitors to see. To add canonical URLs or Open Graph images, use absolute URLs under `https://portfolio.masonboard.com/` in the relevant page’s `<head>`.
 
 ## Add a project
 
